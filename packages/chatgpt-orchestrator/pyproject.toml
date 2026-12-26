@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Claude-orchestrated pool of browser-driven free ChatGPT workers, exposed over MCP / Skill / ACP."
 readme = "README.md"
 requires-python = ">=3.12"
-license = { text = "MIT" }
+license = { text = "LicenseRef-MIT-NC" }
 authors = [{ name = "kyle" }]
 dependencies = [
     "pydantic>=2.7",
